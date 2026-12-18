@@ -1,11 +1,8 @@
-Millionaire Mystery
+# Millionaire Mystery
 
-Initial Creation Date - September 2025
+**Initial Creation Date:** September 2023
+**Updated Completion Date:** January 2024
 
-Updated Completion Date - January 2026
+Millionaire Mystery is a mystery game I developed using Python and Streamlit. The game allows players to explore mystery cases, review clues, and work through different challenges.
 
-Millionaire Mystery is a mystery game I developed. 
-After creating the initial version, I decided to improve the design by updating the CSS and redoing the visual layout to make the game
-more engaging and enjoyable to play.
-
-The game is built with Python and Streamlit, providing an interactive interface for players.
+After creating the initial version, I revisited the project and improved the design by updating the CSS and visual layout to make the game more engaging and enjoyable to play.
